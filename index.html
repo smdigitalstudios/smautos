@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SM Autos | Premium &amp; Exotic Vehicles in Ilorin</title>
+    <meta name="description" content="SM Autos is a dealership in Ilorin, Nigeria for premium new, used and exotic vehicles. Sourced, inspected and delivered with confidence.">
+    <meta name="theme-color" content="#0a0a0a">
+    <meta property="og:title" content="SM Autos | Drive Beyond Expectations">
+    <meta property="og:description" content="Premium new, used and exotic vehicles in Ilorin, Nigeria.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/poster-hero.webp">
+
+    <link rel="icon" href="icon/favicon-64.png" type="image/png">
+    <link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
+    <link rel="preload" href="fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/manrope-var.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/jetbrains-mono-var.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add('js');</script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "AutoDealer",
+        "name": "SM Autos",
+        "description": "Premium new, used and exotic vehicles.",
+        "email": "info@smautos.com",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Ilorin",
+            "addressRegion": "Kwara State",
+            "addressCountry": "NG"
+        }
+    }
+    </script>
+</head>
+<body>
+    <a class="skip" href="#inventory">Skip to content</a>
+    <div class="cursor" id="cursor" aria-hidden="true"><span id="cursorLabel"></span></div>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="header__bar">
+            <a class="brand" href="#top" aria-label="SM Autos home">
+                <img src="icon/sm-mark.png" alt="" width="202" height="233" class="brand__mark">
+                <span class="brand__name">SM Autos</span>
+            </a>
+
+            <nav class="nav" aria-label="Primary">
+                <a href="#inventory" data-link="inventory">Inventory</a>
+                <a href="#about" data-link="about">About</a>
+                <a href="#financing" data-link="financing">Financing</a>
+                <a href="#contact" data-link="contact">Contact</a>
+            </nav>
+
+            <div class="header__actions">
+                <a href="mailto:info@smautos.com?subject=Test%20drive%20request" class="btn btn--solid btn--sm"><span>Book a test drive</span></a>
+                <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MOBILE MENU -->
+    <div class="menu" id="menu" aria-hidden="true">
+        <nav class="menu__nav" aria-label="Mobile">
+            <a href="#inventory"><i>01</i>Inventory</a>
+            <a href="#about"><i>02</i>About</a>
+            <a href="#financing"><i>03</i>Financing</a>
+            <a href="#contact"><i>04</i>Contact</a>
+        </nav>
+        <div class="menu__foot">
+            <a href="mailto:info@smautos.com?subject=Test%20drive%20request" class="btn btn--solid"><span>Book a test drive</span></a>
+            <p>Ilorin, Kwara State, Nigeria</p>
+            <a href="mailto:info@smautos.com">info@smautos.com</a>
+        </div>
+    </div>
+
+    <main id="top">
+        <!-- HERO -->
+        <section class="hero grain">
+            <div class="hero__media">
+                <video class="hero__video" autoplay muted loop playsinline preload="auto" poster="images/poster-hero.webp" aria-hidden="true">
+                    <source src="video/hero.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="hero__shade"></div>
+
+            <div class="hero__content container">
+                <h1 class="hero__title display">
+                    <span class="line"><span class="line__in" style="--i:0">Drive beyond</span></span>
+                    <span class="line"><span class="line__in" style="--i:1">expectations.</span></span>
+                </h1>
+                <p class="hero__lead fade" style="--d:.55s">Premium new, used and exotic vehicles, sourced, inspected and delivered with confidence.</p>
+                <div class="hero__actions fade" style="--d:.7s">
+                    <a href="#inventory" class="btn btn--solid"><span>View inventory</span></a>
+                    <a href="#contact" class="btn"><span>Schedule a test drive</span></a>
+                </div>
+            </div>
+            <span class="hero__scroll" aria-hidden="true"></span>
+        </section>
+
+        <!-- BRANDS -->
+        <section class="brands" aria-label="Featured brands">
+            <p class="label brands__label">Featured brands</p>
+            <div class="marquee">
+                <ul class="marquee__group">
+                    <li><img src="icon/lamborghini.webp" alt="Lamborghini" width="107" height="120" loading="lazy"></li>
+                    <li><img src="icon/rolls-royce.webp" alt="Rolls-Royce" width="69" height="120" loading="lazy"></li>
+                    <li><img src="icon/porsche.webp" alt="Porsche" width="93" height="120" loading="lazy"></li>
+                    <li><img src="icon/lexus.webp" alt="Lexus" width="187" height="120" loading="lazy"></li>
+                    <li><img src="icon/bugatti.webp" alt="Bugatti" width="236" height="120" loading="lazy"></li>
+                    <li><img src="icon/pagani.webp" alt="Pagani" width="224" height="120" loading="lazy"></li>
+                    <li><img src="icon/koenigsegg.webp" alt="Koenigsegg" width="86" height="120" loading="lazy"></li>
+                </ul>
+                <ul class="marquee__group" aria-hidden="true">
+                    <li><img src="icon/lamborghini.webp" alt="" width="107" height="120" loading="lazy"></li>
+                    <li><img src="icon/rolls-royce.webp" alt="" width="69" height="120" loading="lazy"></li>
+                    <li><img src="icon/porsche.webp" alt="" width="93" height="120" loading="lazy"></li>
+                    <li><img src="icon/lexus.webp" alt="" width="187" height="120" loading="lazy"></li>
+                    <li><img src="icon/bugatti.webp" alt="" width="236" height="120" loading="lazy"></li>
+                    <li><img src="icon/pagani.webp" alt="" width="224" height="120" loading="lazy"></li>
+                    <li><img src="icon/koenigsegg.webp" alt="" width="86" height="120" loading="lazy"></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- INVENTORY -->
+        <section class="section" id="inventory" data-nav="inventory">
+            <div class="container">
+                <div class="section__head" data-reveal="lines">
+                    <h2 class="h2 display">
+                        <span class="line"><span class="line__in" style="--i:0">Featured</span></span>
+                        <span class="line"><span class="line__in" style="--i:1">collection</span></span>
+                    </h2>
+                    <a href="#contact" class="link head__aside">Full inventory on request</a>
+                </div>
+
+                <div class="cars">
+                    <a class="car" href="#contact" data-reveal="card" data-cursor="Enquire">
+                        <div class="car__media"><img src="images/lexus-lfa.webp" alt="Silver Lexus LFA parked beside a garage" width="675" height="1200" loading="lazy" style="--pos:50% 68%"></div>
+                        <div class="car__body">
+                            <p class="car__brand">Lexus</p>
+                            <h3 class="car__name">LFA</h3>
+                            <p class="car__meta"><span>Price on request</span><span class="car__cta">Enquire</span></p>
+                        </div>
+                    </a>
+                    <a class="car" href="#contact" data-reveal="card" data-cursor="Enquire">
+                        <div class="car__media"><img src="images/lamborghini-murcielago.webp" alt="Silver Lamborghini Murci&eacute;lago driving on a desert track at dusk" width="736" height="917" loading="lazy" style="--pos:50% 60%"></div>
+                        <div class="car__body">
+                            <p class="car__brand">Lamborghini</p>
+                            <h3 class="car__name">Murci&eacute;lago</h3>
+                            <p class="car__meta"><span>Price on request</span><span class="car__cta">Enquire</span></p>
+                        </div>
+                    </a>
+                    <a class="car" href="#contact" data-reveal="card" data-cursor="Enquire">
+                        <div class="car__media"><img src="images/mercedes-slr-mclaren.webp" alt="Silver Mercedes-Benz SLR McLaren at night with headlights on" width="736" height="917" loading="lazy" style="--pos:50% 65%"></div>
+                        <div class="car__body">
+                            <p class="car__brand">Mercedes-Benz</p>
+                            <h3 class="car__name">SLR McLaren</h3>
+                            <p class="car__meta"><span>Price on request</span><span class="car__cta">Enquire</span></p>
+                        </div>
+                    </a>
+                    <a class="car" href="#contact" data-reveal="card" data-cursor="Enquire">
+                        <div class="car__media"><img src="images/ferrari-f40.webp" alt="Red Ferrari F40 cornering on a mountain road" width="504" height="626" loading="lazy" style="--pos:50% 60%"></div>
+                        <div class="car__body">
+                            <p class="car__brand">Ferrari</p>
+                            <h3 class="car__name">F40</h3>
+                            <p class="car__meta"><span>Price on request</span><span class="car__cta">Enquire</span></p>
+                        </div>
+                    </a>
+                    <a class="car" href="#contact" data-reveal="card" data-cursor="Enquire">
+                        <div class="car__media"><img src="images/bmw-m3-e30.webp" alt="White BMW M3 E30 driving at speed at dusk" width="795" height="800" loading="lazy" style="--pos:50% 55%"></div>
+                        <div class="car__body">
+                            <p class="car__brand">BMW</p>
+                            <h3 class="car__name">M3 E30</h3>
+                            <p class="car__meta"><span>Price on request</span><span class="car__cta">Enquire</span></p>
+                        </div>
+                    </a>
+                    <a class="car" href="#contact" data-reveal="card" data-cursor="Enquire">
+                        <div class="car__media"><img src="images/mclaren-p1.webp" alt="McLaren P1 parked among trees in warm sunlight" width="1000" height="1073" loading="lazy" style="--pos:50% 62%"></div>
+                        <div class="car__body">
+                            <p class="car__brand">McLaren</p>
+                            <h3 class="car__name">P1</h3>
+                            <p class="car__meta"><span>Price on request</span><span class="car__cta">Enquire</span></p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SHOWCASE -->
+        <section class="showcase grain" id="showcase" data-nav="inventory" aria-label="Featured showcase">
+            <div class="showcase__media">
+                <video data-lazy-video muted loop playsinline preload="none" poster="images/poster-porsche.webp" aria-hidden="true">
+                    <source src="video/porsche-gt3rs.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="showcase__shade"></div>
+            <div class="showcase__content container" data-reveal="lines">
+                <h2 class="showcase__title display">
+                    <span class="line"><span class="line__in" style="--i:0">Porsche</span></span>
+                    <span class="line line--sub"><span class="line__in" style="--i:1">911 GT3 RS</span></span>
+                </h2>
+                <a href="#contact" class="link">Enquire about this car</a>
+            </div>
+        </section>
+
+        <!-- IN MOTION -->
+        <section class="section section--tight" id="motion" data-nav="inventory">
+            <div class="container">
+                <div class="section__head" data-reveal="lines">
+                    <h2 class="h2 display">
+                        <span class="line"><span class="line__in" style="--i:0">In motion</span></span>
+                    </h2>
+                    <p class="label head__aside">Tap a video for sound</p>
+                </div>
+                <div class="reels">
+                    <figure class="reel" data-reveal>
+                        <div class="reel__frame" data-cursor="Unmute">
+                            <video data-lazy-video data-sound muted loop playsinline preload="none" poster="images/poster-laferrari.webp" aria-label="Ferrari LaFerrari driving through Monaco at night">
+                                <source src="video/laferrari-monaco.mp4" type="video/mp4">
+                            </video>
+                            <button class="sound" type="button" aria-pressed="false" aria-label="Turn sound on: LaFerrari in Monaco">
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z"/><path class="sound__waves" d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/><path class="sound__slash" d="M16 9.5l5 5M21 9.5l-5 5"/></svg>
+                                <span class="sound__text">Unmute</span>
+                            </button>
+                        </div>
+                        <figcaption>LaFerrari &mdash; Monaco</figcaption>
+                    </figure>
+                    <figure class="reel" data-reveal>
+                        <div class="reel__frame" data-cursor="Unmute">
+                            <video data-lazy-video data-sound muted loop playsinline preload="none" poster="images/poster-lamborghini.webp" aria-label="Lamborghini heritage film">
+                                <source src="video/lamborghini-heritage.mp4" type="video/mp4">
+                            </video>
+                            <button class="sound" type="button" aria-pressed="false" aria-label="Turn sound on: Lamborghini heritage film">
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z"/><path class="sound__waves" d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/><path class="sound__slash" d="M16 9.5l5 5M21 9.5l-5 5"/></svg>
+                                <span class="sound__text">Unmute</span>
+                            </button>
+                        </div>
+                        <figcaption>Lamborghini &mdash; Heritage</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section section--rule" id="about" data-nav="about">
+            <div class="container">
+                <div class="about__intro" data-reveal="lines">
+                    <h2 class="h2 display">
+                        <span class="line"><span class="line__in" style="--i:0">Exceptional cars,</span></span>
+                        <span class="line"><span class="line__in" style="--i:1">handled with care.</span></span>
+                    </h2>
+                    <p class="about__text">SM Autos is a dealership in Ilorin for premium new, used and exotic vehicles. Every car is chosen with intent and prepared properly before it reaches you.</p>
+                </div>
+
+                <ol class="pillars">
+                    <li data-reveal="pillar" style="--i:0">
+                        <span class="pillars__no">01</span>
+                        <h3 class="display">Sourced</h3>
+                        <p>Carefully selected vehicles from sources we trust.</p>
+                    </li>
+                    <li data-reveal="pillar" style="--i:1">
+                        <span class="pillars__no">02</span>
+                        <h3 class="display">Inspected</h3>
+                        <p>Every car checked before it is offered to you.</p>
+                    </li>
+                    <li data-reveal="pillar" style="--i:2">
+                        <span class="pillars__no">03</span>
+                        <h3 class="display">Delivered</h3>
+                        <p>Handed over with confidence, ready to drive.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- FINANCING -->
+        <section class="section section--rule" id="financing" data-nav="financing">
+            <div class="container split">
+                <div class="split__head" data-reveal="lines">
+                    <h2 class="h2 display">
+                        <span class="line"><span class="line__in" style="--i:0">Financing</span></span>
+                    </h2>
+                    <p class="split__text">Talk to our team about flexible payment options for your next vehicle. We will walk you through what is available and arrange it with you.</p>
+                    <a href="mailto:info@smautos.com?subject=Financing%20enquiry" class="link">Ask about financing</a>
+                </div>
+
+                <ol class="steps">
+                    <li data-reveal="pillar" style="--i:0">
+                        <span class="steps__no">01</span>
+                        <h3 class="display">Choose your car</h3>
+                        <p>Browse the collection or tell us what you are looking for.</p>
+                    </li>
+                    <li data-reveal="pillar" style="--i:1">
+                        <span class="steps__no">02</span>
+                        <h3 class="display">Talk to our team</h3>
+                        <p>We explain the options and answer every question.</p>
+                    </li>
+                    <li data-reveal="pillar" style="--i:2">
+                        <span class="steps__no">03</span>
+                        <h3 class="display">Drive away</h3>
+                        <p>Paperwork handled, car prepared and handed over.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="cta" id="contact" data-nav="contact">
+            <div class="container cta__inner" data-reveal="lines">
+                <h2 class="cta__title display">
+                    <span class="line"><span class="line__in" style="--i:0">Ready to</span></span>
+                    <span class="line"><span class="line__in" style="--i:1">find your</span></span>
+                    <span class="line"><span class="line__in" style="--i:2">dream car?</span></span>
+                </h2>
+                <div class="cta__side">
+                    <p>Explore our collection or schedule a test drive today.</p>
+                    <div class="cta__actions">
+                        <a href="mailto:info@smautos.com?subject=Test%20drive%20request" class="btn btn--solid"><span>Schedule a test drive</span></a>
+                        <a href="tel:+2340000000000" class="btn"><span>Call us</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__top">
+                <div class="footer__brand">
+                    <img src="icon/sm-autos.png" alt="SM Autos" width="285" height="325" loading="lazy" class="footer__logo">
+                    <p>Premium new, used &amp; exotic vehicles &mdash; sourced, inspected, and delivered with confidence.</p>
+                </div>
+
+                <div class="footer__col">
+                    <h4>Explore</h4>
+                    <a href="#inventory">Inventory</a>
+                    <a href="#about">About</a>
+                    <a href="#financing">Financing</a>
+                    <a href="#contact">Contact</a>
+                </div>
+
+                <div class="footer__col">
+                    <h4>Contact</h4>
+                    <p>Ilorin, Kwara State, Nigeria</p>
+                    <a href="tel:+2340000000000">+234 000 000 0000</a>
+                    <a href="mailto:info@smautos.com">info@smautos.com</a>
+                </div>
+
+                <div class="footer__col">
+                    <h4>Follow</h4>
+                    <a href="#">Instagram</a>
+                    <a href="#">WhatsApp</a>
+                    <a href="#">X</a>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>&copy; <span id="year">2026</span> SM Autos. All rights reserved.</p>
+                <p>Built by SM Digital Studios</p>
+            </div>
+        </div>
+
+        <a class="footer__mark display" id="mark" href="#top" aria-label="SM Autos, back to top">
+            <span class="mark__row" aria-hidden="true">
+                <span class="ch">S</span><span class="ch">M</span><span class="ch ch--gap"></span><span class="ch">A</span><span class="ch">U</span><span class="ch">T</span><span class="ch">O</span><span class="ch">S</span>
+            </span>
+        </a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
